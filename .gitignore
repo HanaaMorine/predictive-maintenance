@@ -1,0 +1,29 @@
+# --- Environnement virtuel ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Données : jamais versionnées ---
+# On ignore tout le contenu de data/, mais on garde l'arborescence
+# (dossiers + .gitkeep) pour que la structure existe après un clone.
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# --- Modèles entraînés ---
+models/*.pkl
+models/*.joblib
+
+# --- Divers ---
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
