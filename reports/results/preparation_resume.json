@@ -1,0 +1,56 @@
+{
+  "horizon_jours": 7,
+  "n_variables_numeriques": 33,
+  "variables_numeriques": [
+    "metric1",
+    "metric2",
+    "metric3",
+    "metric4",
+    "metric5",
+    "metric6",
+    "metric7",
+    "metric9",
+    "metric1_diff",
+    "metric2_diff",
+    "metric3_diff",
+    "metric4_diff",
+    "metric5_diff",
+    "metric6_diff",
+    "metric7_diff",
+    "metric9_diff",
+    "metric1_mean7",
+    "metric2_mean7",
+    "metric3_mean7",
+    "metric4_mean7",
+    "metric5_mean7",
+    "metric6_mean7",
+    "metric7_mean7",
+    "metric9_mean7",
+    "metric2_max7",
+    "metric3_max7",
+    "metric4_max7",
+    "metric7_max7",
+    "metric9_max7",
+    "metric6_ecart7",
+    "metric2_cummax",
+    "metric4_cummax",
+    "metric7_cummax"
+  ],
+  "variables_categorielles": [
+    "famille"
+  ],
+  "train": {
+    "lignes": 99751,
+    "machines": 934,
+    "lignes_positives": 566,
+    "taux_positif_pct": 0.567,
+    "pannes": 82
+  },
+  "test": {
+    "lignes": 24742,
+    "machines": 235,
+    "lignes_positives": 152,
+    "taux_positif_pct": 0.614,
+    "pannes": 24
+  }
+}

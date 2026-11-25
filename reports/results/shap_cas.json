@@ -1,0 +1,127 @@
+{
+  "modele": "XGBoost",
+  "unite": "log-odds",
+  "valeur_base": -2.6614882946014404,
+  "cas": {
+    "vrai_positif": {
+      "device": "W1F03D4L",
+      "date": "2015-05-17",
+      "proba": 0.9695671796798706,
+      "cible": 1,
+      "jours_avant_panne": 1,
+      "valeur_base": -2.6614882946014404,
+      "top_contributions": [
+        {
+          "variable": "metric4_diff",
+          "valeur": 86.0,
+          "contribution": 1.259716510772705
+        },
+        {
+          "variable": "metric4",
+          "valeur": 86.0,
+          "contribution": 1.2326459884643555
+        },
+        {
+          "variable": "metric2",
+          "valeur": 13560.0,
+          "contribution": 0.8199980854988098
+        },
+        {
+          "variable": "metric2_mean7",
+          "valeur": 3354.285714285714,
+          "contribution": 0.6366512775421143
+        },
+        {
+          "variable": "metric2_diff",
+          "valeur": 11512.0,
+          "contribution": 0.5173847079277039
+        },
+        {
+          "variable": "metric2_max7",
+          "valeur": 13560.0,
+          "contribution": 0.4598849415779114
+        }
+      ]
+    },
+    "fausse_alerte": {
+      "device": "Z1F147WQ",
+      "date": "2015-10-06",
+      "proba": 0.9385834336280823,
+      "cible": 0,
+      "jours_avant_panne": null,
+      "valeur_base": -2.6614882946014404,
+      "top_contributions": [
+        {
+          "variable": "metric7_max7",
+          "valeur": 176.0,
+          "contribution": 1.2879279851913452
+        },
+        {
+          "variable": "metric7_cummax",
+          "valeur": 176.0,
+          "contribution": 1.0573784112930298
+        },
+        {
+          "variable": "metric2_cummax",
+          "valeur": 64584.0,
+          "contribution": 1.056638240814209
+        },
+        {
+          "variable": "metric2",
+          "valeur": 64584.0,
+          "contribution": 0.5380773544311523
+        },
+        {
+          "variable": "metric7_mean7",
+          "valeur": 32.0,
+          "contribution": 0.5352458953857422
+        },
+        {
+          "variable": "metric2_diff",
+          "valeur": 51496.0,
+          "contribution": 0.4460301399230957
+        }
+      ]
+    },
+    "panne_manquee": {
+      "device": "S1F11MB0",
+      "date": "2015-01-29",
+      "proba": 0.011183503083884716,
+      "cible": 1,
+      "jours_avant_panne": 0,
+      "valeur_base": -2.6614882946014404,
+      "top_contributions": [
+        {
+          "variable": "famille_S1F1",
+          "valeur": 1.0,
+          "contribution": -0.3563392460346222
+        },
+        {
+          "variable": "metric6",
+          "valeur": 211476.0,
+          "contribution": -0.32678455114364624
+        },
+        {
+          "variable": "metric4",
+          "valeur": 0.0,
+          "contribution": -0.25493621826171875
+        },
+        {
+          "variable": "metric7_max7",
+          "valeur": 0.0,
+          "contribution": -0.11450814455747604
+        },
+        {
+          "variable": "metric2",
+          "valeur": 0.0,
+          "contribution": -0.10854464024305344
+        },
+        {
+          "variable": "metric7_cummax",
+          "valeur": 0.0,
+          "contribution": -0.10117536038160324
+        }
+      ]
+    }
+  }
+}

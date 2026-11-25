@@ -1,0 +1,6 @@
+{
+  "modele": "XGBoost",
+  "seuil": 0.4443129003047943,
+  "critere": "PR-AUC moyenne en validation croisée groupée",
+  "regle_seuil": "maximisation du F2 sur prédictions hors pli du train"
+}
