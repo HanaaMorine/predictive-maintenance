@@ -1,0 +1,17 @@
+{
+  "n_lignes": 124494,
+  "n_colonnes": 12,
+  "n_manquants": 0,
+  "n_doublons": 1,
+  "date_min": "2015-01-01",
+  "date_max": "2015-11-02",
+  "n_jours": 304,
+  "n_machines": 1169,
+  "n_pannes": 106,
+  "taux_panne_pct": 0.0851,
+  "lignes_par_machine_mediane": 84.0,
+  "lignes_par_machine_min": 1,
+  "lignes_par_machine_max": 304,
+  "part_pannes_dernier_jour_pct": 95.3,
+  "metric7_egal_metric8": true
+}
