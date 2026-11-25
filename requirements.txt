@@ -12,3 +12,4 @@ streamlit
 pytest
 joblib
 requests
+fpdf2
