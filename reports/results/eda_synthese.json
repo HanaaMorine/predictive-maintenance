@@ -7,6 +7,7 @@
   "date_max": "2015-11-02",
   "n_jours": 304,
   "n_machines": 1169,
+  "n_machines_premier_jour": 1163,
   "n_pannes": 106,
   "taux_panne_pct": 0.0851,
   "lignes_par_machine_mediane": 84.0,
