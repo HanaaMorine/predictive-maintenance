@@ -37,3 +37,21 @@ pandas, numpy, scikit-learn, xgboost, shap, matplotlib, seaborn, jupyter,
 FastAPI + uvicorn (`api/`), Streamlit (`app/`), pytest, joblib, requests.
 
 Environnement virtuel : `.venv/` (Windows : `.venv\Scripts\Activate.ps1`).
+
+## Description des données (`data/raw/predictive_maintenance_dataset.csv`)
+- **124 494 lignes × 12 colonnes**, aucune valeur manquante, 1 ligne dupliquée (à supprimer).
+- Format **panel / série temporelle** : 1 ligne = 1 machine (`device`) × 1 jour (`date`).
+  - `date` : chaîne `M/J/AAAA`, du **2015-01-01 au 2015-11-02** (304 jours distincts).
+  - `device` : identifiant de machine (1 169 machines, de 1 à 304 lignes chacune, médiane 84).
+    Les 4 premiers caractères (`S1F0`, `W1F1`, `Z1F0`…) semblent coder une famille / un modèle.
+  - `failure` : **variable cible** binaire (0/1) — **106 pannes seulement (0,085 %)**,
+    106 machines distinctes en panne (au plus 1 panne par machine). 95 % des pannes surviennent
+    le dernier jour d'observation de la machine (machine retirée ensuite).
+  - `metric1` … `metric9` : 9 mesures capteurs anonymisées, entières (int64), très asymétriques.
+    `metric8` est **strictement identique** à `metric7` (doublon à supprimer).
+    `metric1` (~124 k valeurs distinctes) et `metric6` sont quasi continues ; les autres sont des
+    compteurs majoritairement nuls (`metric2`, `metric4`, `metric7` non nuls bien plus souvent
+    les jours de panne).
+- Conséquences : plusieurs lignes par machine et données temporelles → **découpage par machine
+  (groupes)**, jamais aléatoire ligne à ligne ; variables de tendance calculées par machine en
+  n'utilisant que le passé.
