@@ -1,6 +1,9 @@
 # Tableau de bord Power BI — propositions de visuels
 
 ## Import
+Le fichier n'est pas versionné : le générer avec `python -m src.export_powerbi`
+(après `src.preprocessing`, `src.train` et `src.explain`).
+
 `Obtenir les données > Texte/CSV` → `reports/powerbi/powerbi_data.csv`
 (UTF-8, séparateur `;`, décimale `,`). Vérifier que `date` est typée *Date* et
 `probabilite_panne` *Nombre décimal*.

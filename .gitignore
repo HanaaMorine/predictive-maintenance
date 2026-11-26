@@ -27,3 +27,7 @@ models/*.joblib
 Thumbs.db
 .vscode/
 .idea/
+
+# --- Exports contenant des valeurs du jeu de données (régénérables) ---
+reports/results/predictions_test.csv
+reports/powerbi/powerbi_data.csv

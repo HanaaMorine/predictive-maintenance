@@ -12,6 +12,11 @@ de **détecter le maximum de pannes à l'avance (rappel)** tout en gardant un vo
 fausses alertes acceptable pour les équipes de maintenance.
 
 ## Données
+Source : jeu de données Kaggle **« Predictive Maintenance Dataset »** (Himanshu Agarwal, licence MIT) —
+<https://www.kaggle.com/datasets/hiimanshuagarwal/predictive-maintenance-dataset>.
+Les données ne sont pas versionnées dans ce dépôt : télécharger le fichier
+`predictive_maintenance_dataset.csv` et le placer dans `data/raw/`.
+
 `data/raw/predictive_maintenance_dataset.csv` — 124 494 lignes (machine × jour), du
 01/01/2015 au 02/11/2015, 1 169 machines, 9 capteurs anonymisés (`metric1`…`metric9`).
 **106 pannes seulement (0,085 % des lignes)** : déséquilibre extrême.
@@ -62,7 +67,18 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
-Placer le fichier de données dans `data/raw/predictive_maintenance_dataset.csv`.
+Placer le fichier de données dans `data/raw/predictive_maintenance_dataset.csv`
+(téléchargement : voir la section [Données](#données)).
+
+### Fichiers générés non versionnés
+Les fichiers qui reprennent ligne à ligne des valeurs du jeu de données ne sont pas publiés ;
+ils se régénèrent localement après téléchargement des données :
+
+| Fichier | Commande |
+|---|---|
+| `data/processed/train.csv`, `test.csv` | `python -m src.preprocessing` |
+| `models/best_model.joblib`, `reports/results/predictions_test.csv` | `python -m src.train` (≈ 15 min) |
+| `reports/powerbi/powerbi_data.csv` | `python -m src.export_powerbi` (après `src.train` et `src.explain`) |
 
 ## Lancement
 ```powershell
@@ -100,7 +116,7 @@ app/app.py           application Streamlit
 tests/               tests pytest (préparation + API)
 reports/figures/     graphiques
 reports/results/     métriques (CSV / JSON)
-reports/powerbi/     export Power BI + propositions de visuels
+reports/powerbi/     propositions de visuels (export Power BI généré, non versionné)
 ```
 
 ## Limites
